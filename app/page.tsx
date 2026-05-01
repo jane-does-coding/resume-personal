@@ -1,65 +1,48 @@
 import Image from "next/image";
 
 export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+	return (
+		<div className="h-screen w-screen bg-neutral-50 text-black">
+			<div className="w-[95vw] mx-auto border-x-none flex flex-col">
+				<h1 className="text-[16vh] font-extralight Mamenchisa text-blue-400 leading-[20vh] flex items-center justify-center">
+					<span className="text-amber-950">Jane</span>
+					<span className="h-[2vh] w-[2vh] rounded-full bg-amber-950 mx-[2vw] mt-[5vh]"></span>{" "}
+					Web Developer
+				</h1>
+				<div className="flex w-full items-center justify-between mt-[3vh]">
+					<p className="text-[1.75vh] text-amber-950">
+						Web Design • Web Development
+					</p>
+					<p className="text-[1.75vh] text-amber-950">
+						The Best Web Developer You'll Ever Find
+					</p>
+				</div>
+				<div className="bg-neutral-300 w-full h-[40vh] mt-[2vh]"></div>
+				<div className="w-full border-0 border-amber-950 border-dotted flex items-center justify-center mt-[3vh] ">
+					<p className="w-full border-y-3 border-amber-950 border-x-3 text-amber-950 Mamenchisa text-[6vh] leading-[6vh] border-dotted py-[3vh] flex items-center justify-center">
+						Github
+					</p>
+					<p className="w-full border-y-3 border-amber-950 border-r-3 text-blue-400 Mamenchisa text-[6vh] leading-[6vh] border-dotted py-[3vh] flex items-center justify-center">
+						Linkein
+					</p>
+					<p className="w-full border-y-3 border-blue-950 border-r-3 text-amber-950 Mamenchisa text-[6vh] leading-[6vh] border-dotted py-[3vh] flex items-center justify-center">
+						Youtube
+					</p>
+					<p className="w-full border-y-3 border-amber-950 border-r-3 text-blue-400 Mamenchisa text-[6vh] leading-[6vh] border-dotted py-[3vh] flex items-center justify-center">
+						Instagram
+					</p>
+				</div>
+				<section className="flex flex-col">
+					<div className="flex items-center justify-between">
+						<h1 className="text-[10vh] font-extralight Mamenchisa text-blue-400 leading-[16vh] flex items-center justify-start mt-[3vh]">
+							<span className="text-amber-950 mr-[2vw]">What</span> I did
+						</h1>
+						<p className="w-[15vw] text-[1.75vh] text-amber-950">
+							Lorem ipsum dolor sit amet consectetur adipisicing elit, Ipsa.
+						</p>
+					</div>
+				</section>
+			</div>
+		</div>
+	);
 }
