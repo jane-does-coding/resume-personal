@@ -53,6 +53,35 @@ export default function Home() {
 							Lorem ipsum dolor sit amet consectetur adipisicing elit, Ipsa.
 						</p>
 					</div>
+					<div className="mt-[3vh] flex flex-col gap-[2vh]">
+						{[
+							{
+								name: "Campfire",
+								role: "Organizer • Utah",
+								desc: "Led and organized a 12-hour beginner-friendly high school game jam. Coordinated outreach, sponsorships, venue planning, and developer experience.",
+								year: "2026",
+							},
+						].map((event, i) => (
+							<div
+								key={i}
+								className="border-3 border-dotted border-amber-950 p-[2vw] flex justify-between hover:bg-blue-50 transition-all"
+							>
+								<div className="w-[70%]">
+									<h2 className="text-[5vh] Mamenchisa text-blue-400">
+										{event.name}
+									</h2>
+									<p className="text-[2vh] text-amber-950">{event.role}</p>
+									<p className="mt-[1vh] text-[1.8vh] text-amber-950">
+										{event.desc}
+									</p>
+								</div>
+
+								<div className="text-[8vh] Mamenchisa text-amber-950">
+									{event.year}
+								</div>
+							</div>
+						))}
+					</div>
 				</section>
 				<section className="flex flex-col">
 					<div className="flex items-center justify-between">
